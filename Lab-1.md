@@ -4,13 +4,13 @@
 
 2. Add the following code to the client script:
 
-'''javascript
+```javascript
 spUtil.recordWatch($scope, c.options.table, c.options.filter, function() {
 		c.data.stats = null;
 		c.server.update();
 		$scope.$broadcast("trend-chart.refresh");
 	});
-'''
+```
 
 3. Save the widget
 
@@ -35,7 +35,7 @@ spUtil.recordWatch($scope, c.options.table, c.options.filter, function() {
 
 5. Replace Line 6 in the client controller with this code:
 
-'''javascript
+```javascript
 if (c.options.enable_recordwatcher) {
 		spUtil.recordWatch($scope, c.options.table, c.options.filter, function() {
 			c.data.chartData = null;
@@ -47,4 +47,4 @@ if (c.options.enable_recordwatcher) {
 			c.server.update();
 		});
 	}
-'''
+```
