@@ -17,3 +17,5 @@ spUtil.recordWatch($scope, "sp_widget", "sys_id=" + $scope.widget.sys_id, functi
 ```
 
 4. Save the widget
+
+Now whenever you edit this widget, any page using that widget will automatically refresh.
