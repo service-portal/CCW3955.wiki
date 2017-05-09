@@ -33,7 +33,7 @@ spUtil.recordWatch($scope, c.options.table, c.options.filter, function() {
 
 4. Click **Save**
 
-5. Replace Line 6 in the client controller with this code:
+5. Replace Line 6 in the client script with this code:
 
 ```javascript
 if (c.options.enable_recordwatcher) {
@@ -48,3 +48,5 @@ if (c.options.enable_recordwatcher) {
 		});
 	}
 ```
+
+6. Save the widget
